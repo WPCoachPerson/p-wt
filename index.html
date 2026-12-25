@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Personal trainer em Porto Velho/RO e online para iniciantes e adultos depois dos 40: treinamento de força, longevidade e método. PRIME7 WT (primeiros 7 dias, R$ 37), RESET 27 dias com acompanhamento, consultoria online e presencial com Will Treinador — WT Ciência da Força Humana.">
+<meta name="description" content="Personal trainer em Porto Velho/RO e online para iniciantes e adultos depois dos 40: treinamento de força, longevidade e método. Biblioteca WT com 23 artigos de saúde e treino 40+, PRIME7 WT (primeiros 7 dias, R$ 37), RESET 27 dias com acompanhamento, consultoria online e presencial com Will Treinador — WT Ciência da Força Humana.">
 <meta name="keywords" content="personal trainer Porto Velho, personal trainer online, treinamento de força depois dos 40, musculação para iniciantes, força e longevidade, sarcopenia, treino para idosos, consultoria online de treino, Will Treinador, WT Ciência da Força Humana">
 <meta name="author" content="Wilson Percyval Davy Filho — Will Treinador">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -214,6 +214,29 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
 .post-body .will{background:rgba(0,87,255,.14);border:1px solid var(--blue);border-radius:12px;padding:14px 16px;color:var(--white)}
 .post-body .will strong{color:var(--cyan)}
 .post-meta{color:var(--muted);font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+
+/* artigos em destaque: equilíbrio portal x venda */
+.btn-articles{background:rgba(0,145,255,.13);border-color:rgba(56,198,255,.65);color:var(--white)}
+.btn-articles:hover,.btn-articles:focus-visible{border-color:var(--cyan);background:rgba(0,145,255,.22)}
+.btn-articles .book{flex:none;color:var(--cyan)}
+.showcase{padding:42px 0 56px}
+.showcase .lead{margin-top:14px}
+.article-grid{display:grid;gap:14px;margin-top:26px}
+.article-card{display:flex;flex-direction:column;gap:6px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;min-height:44px}
+.article-card:hover,.article-card:focus-visible{border-color:var(--cyan);outline:none}
+.article-card .tag{align-self:flex-start;margin-bottom:4px}
+.article-card h3{font-size:28px}
+.article-card p{color:var(--silver)}
+.article-card .read{margin-top:auto;padding-top:10px;color:var(--cyan);font-weight:800}
+.showcase-more{margin-top:18px;max-width:520px}
+@media(min-width:760px){
+  .showcase{padding:60px 0 72px}
+  .article-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:420px){
+  .bottombar .in{grid-template-columns:1.32fr 1fr}
+  .bottombar .btn{font-size:16px;padding:10px 8px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -367,7 +390,7 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
    "@type": "WebPage",
    "@id": "#portal",
    "name": "Personal Trainer em Porto Velho e Online | Força depois dos 40 — Will Treinador WT",
-   "description": "Portal WT do Will Treinador: PRIME7 WT (primeiros 7 dias para começar sozinho), RESET 27 dias com acompanhamento, consultoria online, presencial em Porto Velho e biblioteca de dúvidas de saúde e treinamento depois dos 40.",
+   "description": "Portal WT do Will Treinador: PRIME7 WT (primeiros 7 dias para começar sozinho), RESET 27 dias com acompanhamento, consultoria online, presencial em Porto Velho e biblioteca com 23 artigos de dúvidas de saúde e treinamento depois dos 40.",
    "inLanguage": "pt-BR",
    "about": {
     "@id": "#will-treinador"
@@ -654,8 +677,8 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
         </div>
         <nav class="hero-ctas" aria-label="Comece por aqui">
           <a class="btn btn-primary btn-main" href="https://pay.cakto.com.br/3df9szj" target="_blank" rel="noopener">Começar sozinho: PRIME7 WT · 7 dias · R$ 37 →</a>
+          <a class="btn btn-articles" href="#duvidas"><svg class="book" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Ler os artigos: dúvidas de saúde e treino 40+</a>
           <a class="btn btn-ghost" href="#reset">Quero acompanhamento: RESET 27 dias com o Will</a>
-          <a class="btn btn-ghost" href="#planos">Ver consultoria online e planos</a>
           <a class="btn btn-ghost" href="#presencial">Presencial em Porto Velho</a>
         </nav>
         <p class="hero-note">Sem promessa milagrosa. Sem treino aleatório. Ciência traduzida para você entender — e aplicar.</p>
@@ -668,7 +691,41 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
 </header>
 
 <main>
-<nav class="quicknav" aria-label="Nesta página"><div class="wrap"><div class="quick"><a href="#prime7">PRIME7 WT<span>primeiros 7 dias · R$ 37</span></a><a href="#reset">RESET 27 dias<span>com o Will</span></a><a href="#duvidas">Biblioteca de dúvidas<span>saúde e treino 40+</span></a><a href="#planos">Consultoria online<span>FOUNDATION · BUILD · FORGE</span></a><a href="#presencial">Presencial<span>Porto Velho/RO</span></a></div></div></nav>
+<nav class="quicknav" aria-label="Nesta página"><div class="wrap"><div class="quick"><a href="#prime7">PRIME7 WT<span>primeiros 7 dias · R$ 37</span></a><a href="#reset">RESET 27 dias<span>com o Will</span></a><a href="#duvidas">Artigos e dúvidas<span>Biblioteca WT · 23 artigos</span></a><a href="#planos">Consultoria online<span>FOUNDATION · BUILD · FORGE</span></a><a href="#presencial">Presencial<span>Porto Velho/RO</span></a></div></div></nav>
+<section class="showcase" id="artigos-destaque" aria-labelledby="artigos-destaque-titulo">
+  <div class="wrap">
+    <p class="eyebrow">Artigos WT · conteúdo gratuito</p>
+    <h2 id="artigos-destaque-titulo">Biblioteca WT — 23 artigos para tirar a sua dúvida antes de decidir</h2>
+    <p class="lead">Antes de comprar qualquer coisa, leia. São as perguntas que iniciantes e adultos 40+ mais fazem — resposta direta, ciência citada e o sinal de alerta para procurar o médico, em cada artigo.</p>
+    <div class="article-grid">
+      <a class="article-card js-article" href="#duvida-fiquei-anos-parado-como-volto-sem-me-lesionar">
+        <span class="tag">Começando</span>
+        <h3>Fiquei anos parado. Como volto sem me lesionar?</h3>
+        <p>Avaliação primeiro, 2 treinos de força por semana e progressão anotada: voltar devagar de propósito.</p>
+        <span class="read">Ler o artigo →</span>
+      </a>
+      <a class="article-card js-article" href="#duvida-tenho-dor-no-joelho-posso-treinar">
+        <span class="tag">Dor e articulações</span>
+        <h3>Tenho dor no joelho. Posso treinar?</h3>
+        <p>Na maioria dos casos, sim — e parar de vez costuma piorar. Coxa e quadril fortes dividem a carga com a articulação.</p>
+        <span class="read">Ler o artigo →</span>
+      </a>
+      <a class="article-card js-article" href="#duvida-pressao-alta-pode-fazer-musculacao">
+        <span class="tag">Saúde 40+</span>
+        <h3>Pressão alta pode fazer musculação?</h3>
+        <p>Pode — e deve, com a pressão acompanhada, carga moderada e progressiva e respirando durante o esforço.</p>
+        <span class="read">Ler o artigo →</span>
+      </a>
+      <a class="article-card js-article" href="#duvida-uso-mounjaro-vou-perder-musculo">
+        <span class="tag">Comida, sono e remédio</span>
+        <h3>Uso Mounjaro. Vou perder músculo?</h3>
+        <p>Parte do peso perdido vem de massa magra. Treino de força e proteína protegem a sua função enquanto o peso desce.</p>
+        <span class="read">Ler o artigo →</span>
+      </a>
+    </div>
+    <a class="btn btn-articles showcase-more" href="#duvidas">Ver os 23 artigos da Biblioteca WT</a>
+  </div>
+</section>
 <section class="science" id="ciencia">
   <div class="wrap">
     <p class="eyebrow">Ciência em linguagem simples</p>
@@ -689,7 +746,7 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
       </div>
     </div>
     <p class="quote">Você não morre de velhice. <em>Morre de fragilidade.</em></p>
-    <p style="color:var(--silver);margin-top:12px;max-width:760px">E fragilidade se combate com força, equilíbrio, constância e orientação profissional — começando no nível em que você está hoje. Chegou com uma dúvida específica? <a href="#duvidas" style="color:var(--cyan);font-weight:800">Busque na biblioteca de dúvidas de saúde e treino →</a></p>
+    <p style="color:var(--silver);margin-top:12px;max-width:760px">E fragilidade se combate com força, equilíbrio, constância e orientação profissional — começando no nível em que você está hoje. Chegou com uma dúvida específica? <a href="#duvidas" style="color:var(--cyan);font-weight:800">Busque nos artigos da Biblioteca WT de saúde e treino →</a></p>
   </div>
 </section>
 
@@ -847,13 +904,13 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
 
 <section id="duvidas" class="science">
   <div class="wrap">
-    <p class="eyebrow">Biblioteca WT de dúvidas</p>
-    <h2>Dúvidas de saúde e treino depois dos 40</h2>
-    <p class="lead" style="margin-top:14px">As perguntas que leigos, iniciantes e adultos 40+ mais procuram sobre saúde e treinamento, na ordem do que o público mais busca — resumo direto para quem tem pressa e, em cada tema, o <strong>post completo</strong> para ler com calma: imagem-chave, ciência citada com ano, exemplo prático, erros comuns e o sinal de alerta para procurar o médico. Informação geral, sem diagnóstico e sem prescrição: o seu caso é definido na avaliação.</p>
+    <p class="eyebrow">Biblioteca WT · 23 artigos</p>
+    <h2>Artigos e dúvidas de saúde e treino depois dos 40</h2>
+    <p class="lead" style="margin-top:14px">23 artigos com as perguntas que leigos, iniciantes e adultos 40+ mais procuram sobre saúde e treinamento, na ordem do que o público mais busca — resumo direto para quem tem pressa e, em cada tema, o <strong>post completo</strong> para ler com calma: imagem-chave, ciência citada com ano, exemplo prático, erros comuns e o sinal de alerta para procurar o médico. Informação geral, sem diagnóstico e sem prescrição: o seu caso é definido na avaliação.</p>
 
-    <form class="lib-tools" id="libForm" role="search" aria-label="Buscar dúvidas de saúde e treinamento">
+    <form class="lib-tools" id="libForm" role="search" aria-label="Buscar nos artigos de saúde e treinamento">
       <div class="lib-search">
-        <label for="libSearch">Busque a sua dúvida, como no Google</label>
+        <label for="libSearch">Busque a sua dúvida nos artigos, como no Google</label>
         <input id="libSearch" type="search" name="q" placeholder="Ex.: dor no joelho, pressão alta, proteína, Mounjaro…" autocomplete="off" aria-describedby="libCount">
         <ul class="lib-suggest" id="libSuggest" aria-label="Sugestões de busca"></ul>
       </div>
@@ -866,7 +923,7 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
         <button type="button" data-q="voltar">voltar depois de anos parado</button>
         <button type="button" data-q="osteoporose">osteoporose</button>
       </div>
-      <div class="lib-filters" role="group" aria-label="Filtrar dúvidas por tema">
+      <div class="lib-filters" role="group" aria-label="Filtrar artigos por tema">
         <button type="button" data-filter="todos" aria-pressed="true">Todas</button>
         <button type="button" data-filter="dor" aria-pressed="false">Dor e articulações</button>
         <button type="button" data-filter="saude" aria-pressed="false">Saúde 40+</button>
@@ -1722,11 +1779,11 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
     </div>
 
     <div class="lib-empty" id="libEmpty">
-      <p><strong>Não achei essa dúvida na biblioteca ainda.</strong> Tente outra palavra — ou pergunte direto ao Will no Instagram, que ela pode virar o próximo tema.</p>
-      <button type="button" class="btn btn-ghost" id="libClear">Limpar busca e ver todas</button>
+      <p><strong>Não achei esse artigo na biblioteca ainda.</strong> Tente outra palavra — ou pergunte direto ao Will no Instagram, que ela pode virar o próximo tema.</p>
+      <button type="button" class="btn btn-ghost" id="libClear">Limpar busca e ver todos os artigos</button>
     </div>
 
-    <p style="color:var(--muted);margin-top:22px">Biblioteca viva: os temas mais procurados por leigos e adultos 40+ entram aqui, sempre com ciência citada. Conteúdo educacional — não substitui avaliação médica, fisioterapêutica ou nutricional individual.</p>
+    <p style="color:var(--muted);margin-top:22px">Biblioteca viva de artigos: os temas mais procurados por leigos e adultos 40+ entram aqui, sempre com ciência citada. Conteúdo educacional — não substitui avaliação médica, fisioterapêutica ou nutricional individual.</p>
   </div>
 </section>
 
@@ -1779,7 +1836,7 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
       <a href="#reset">Desafio RESET 27 dias</a>
       <a href="#planos">Consultoria online</a>
       <a href="#presencial">Presencial Porto Velho</a>
-      <a href="#duvidas">Biblioteca de dúvidas</a>
+      <a href="#duvidas">Artigos e dúvidas — Biblioteca WT</a>
       <a href="#ciencia">Ciência da força depois dos 40</a>
       <a href="#sobre-will">Quem é o Will</a>
       <a href="#como-funciona">Como funciona</a>
@@ -1795,7 +1852,7 @@ details.post>summary{padding:16px 2px;font-size:18px;color:var(--cyan)}
 <div class="bottombar">
   <div class="in">
     <a class="btn btn-primary" href="#prime7">Começar: PRIME7 · R$ 37</a>
-    <a class="btn btn-ghost" href="https://www.instagram.com/wtreinador/" target="_blank" rel="noopener">Tirar dúvida</a>
+    <a class="btn btn-articles" href="#duvidas">Artigos e dúvidas</a>
   </div>
 </div>
 
@@ -1848,8 +1905,8 @@ document.querySelectorAll('.quiz-opts button').forEach(function(btn){
       if (ok) shown++;
     });
     count.textContent = shown === cards.length
-      ? cards.length + ' dúvidas na biblioteca — busque pela sua palavra ou toque num tema.'
-      : shown + (shown === 1 ? ' dúvida encontrada para a sua busca.' : ' dúvidas encontradas para a sua busca.');
+      ? cards.length + ' artigos na biblioteca — busque pela sua palavra ou toque num tema.'
+      : shown + (shown === 1 ? ' artigo encontrado para a sua busca.' : ' artigos encontrados para a sua busca.');
     empty.classList.toggle('show', shown === 0);
     return shown;
   }
@@ -1917,6 +1974,25 @@ document.querySelectorAll('.quiz-opts button').forEach(function(btn){
     active = 'todos';
     apply(); hideSuggest();
     input.focus();
+  });
+  function resetLibrary(){
+    input.value = '';
+    filters.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-filter') === 'todos' ? 'true' : 'false'); });
+    active = 'todos';
+    apply(); hideSuggest();
+  }
+  document.querySelectorAll('a[href="#duvidas"]').forEach(function(link){
+    link.addEventListener('click', resetLibrary);
+  });
+  document.querySelectorAll('.js-article').forEach(function(link){
+    link.addEventListener('click', function(){
+      resetLibrary();
+      var card = document.getElementById(link.getAttribute('href').slice(1));
+      if (card) {
+        card.classList.add('flash');
+        setTimeout(function(){ card.classList.remove('flash'); }, 2200);
+      }
+    });
   });
   apply();
 })();
